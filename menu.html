@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Rosa | Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel='stylesheet' href='https://cdn.rawgit.com/michalsnik/aos/2.1.1/dist/aos.css'>
+  <link rel="stylesheet" href="./style.css">
+
+  <style>
+    @import url("https://fonts.googleapis.com/css?family=Alex+Brush|Overpass+Mono:600,700");
+    @import url("https://fonts.googleapis.com/css?family=PT+Sans");
+
+    /* Header with background image */
+    header {
+      min-height: 50vh;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0,0,0,0.4)), 
+                  url("http://zigis.com.au/wp-content/uploads/2014/05/holiday2013_front.jpg") 
+                  no-repeat center center;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: white;
+    }
+
+    header nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+    }
+
+    header nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #f39c12;
+    }
+
+    header nav a.active {
+      color: #f39c12;
+    }
+
+    /* Section headings */
+    .menu-section-title {
+      text-align: center;
+      font-family: "Alex Brush", cursive;
+      font-size: 40px;
+      margin: 50px 0 20px;
+      color: #222;
+    }
+
+    .menu-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 20px 40px;
+    }
+
+    .menu-item {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.03);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .menu-item h3 {
+      margin: 10px 0 5px;
+      font-size: 20px;
+    }
+
+    .menu-item p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2><a href="index.html" id="logo">rosa</a></h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <!-- <li><a href="index.html" class="active">menu</a></li>
+        <li><a href="index.html">reservations</a></li>
+        <li><a href="index.html">news</a></li>
+        <li><a href="index.html">contact</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <section class="center-text add-padding">
+    <h1 class="alex-brush"><span class="custom-font">Our</span><br />MENU</h1>
+    <h2>*</h2>
+    <p>Explore our delicious dishes below.</p>
+  </section>
+
+  <!-- Starters -->
+  <h2 class="menu-section-title">Starters</h2>
+  <section class="menu-list">
+    <div class="menu-item">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/12/samosa-recipe.jpg" alt="Samosa">
+      <h3>Samosa</h3>
+      <p>Crispy fried pastry stuffed with spiced potatoes and green sauce. - ₹80</p>
+    </div>
+     <div class="menu-item">
+    <img src="https://sharethespice.com/wp-content/uploads/2024/02/Paneer-Tikka-Featured.jpg" alt="Paneer Tikka">
+    <h3>Paneer Tikka</h3>
+    <p>Marinated cottage cheese grilled in a tandoor. - ₹180</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.vegrecipesofindia.com/wp-content/uploads/2013/01/hara-bhara-kabab-recipe-1.jpg" alt="Hara Bhara Kabab">
+    <h3>Hara Bhara Kabab</h3>
+    <p>Spinach, peas & potato patties. - ₹150</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.simplyorganic.com/media/wysiwyg/tmp/simply-oragnic-Roasted-Tomato-Bruschetta-1080x1080-thumbnail.jpg" alt="Bruschetta">
+    <h3>Bruschetta</h3>
+    <p>Grilled bread topped with tomato, basil & olive oil. - ₹220</p>
+  </div>
+
+  <!-- Non-Veg Starters -->
+  <div class="menu-item">
+    <img src="https://sinfullyspicy.com/wp-content/uploads/2014/03/1200-by-1200-images-2-500x500.jpg" alt="Chicken Tikka">
+    <h3>Chicken Tikka</h3>
+    <p>Smoky marinated chicken pieces. - ₹250</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.whiskaffair.com/wp-content/uploads/2019/11/Amritsari-Fish-2-3.jpg" alt="Fish Amritsari">
+    <h3>Fish Amritsari</h3>
+    <p>Crispy fried fish with Indian spices. - ₹300</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.chilipeppermadness.com/wp-content/uploads/2021/05/Buffalo-Wings-SQ.jpg" alt="Chicken Wings">
+    <h3>Chicken Wings</h3>
+    <p>Spicy buffalo-style wings. - ₹280</p>
+  </div>
+
+  <!-- Soups -->
+  <div class="menu-item">
+    <img src="https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/tomato-shorba-recipe-2.jpg" alt="Tomato Shorba">
+    <h3>Tomato Shorba</h3>
+    <p>Spiced tangy tomato soup. - ₹120</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/03/sweet-corn-soup.jpg" alt="Sweet Corn Soup">
+    <h3>Sweet Corn Soup</h3>
+    <p>Classic Chinese-style thick soup. - ₹150</p>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://www.simplyrecipes.com/thmb/H06uYq4o8V-f51Ljv0NEsM0w4ms=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Minestrone-Soup-LEAD-05-3a2e54d050cc40cfb6ea091d6a75d0a2.jpg" alt="Minestrone Soup">
+    <h3>Minestrone Soup</h3>
+    <p>Italian soup with vegetables & pasta. - ₹200</p>
+  </div>
+  </section>
+
+  <!-- Main Course -->
+  <h2 class="menu-section-title">Main Course</h2>
+  <section class="menu-list">
+    <div class="menu-item">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/07/chicken-biryani.jpg" alt="Chicken Biryani">
+      <h3>Chicken Biryani</h3>
+      <p>Traditional aromatic rice with marinated chicken and Indian spices. - ₹250</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/05/paneer-butter-masala-recipe.jpg" alt="Paneer Butter Masala">
+      <h3>Paneer Butter Masala</h3>
+      <p>Soft paneer cubes in a rich, creamy tomato gravy. - ₹220</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://leschatsgourmets.com/wp-content/uploads/2024/08/les-chats-gourmets-pizza-maison-a-la-sauce-bbq-champignons-de-paris-et-merguez.jpg" alt="Pizza">
+      <h3>BBQ Pizza</h3>
+      <p>Wood-fired pizza with BBQ sauce, mushrooms & chicken. - ₹300</p>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2018/05/butter-naan.jpg" alt="Butter Naan">
+      <h3>Butter Naan</h3>
+      <p>Soft, fluffy Indian bread brushed with butter. - ₹50</p>
+    </div>
+  </section>
+
+  <!-- Desserts -->
+  <h2 class="menu-section-title">Desserts</h2>
+  <section class="menu-list">
+    <div class="menu-item">
+      <img src="https://www.cookwithmanali.com/wp-content/uploads/2014/09/Gulab-Jamun-Recipe.jpg" alt="Gulab Jamun">
+      <h3>Gulab Jamun</h3>
+      <p>Delicious deep-fried dumplings soaked in sugar syrup. - ₹90</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 The Rosa Restaurant</p>
+  </footer>
+</body>
+</html>
+
